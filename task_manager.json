@@ -1,0 +1,52 @@
+{
+  "tasks": [
+    {
+      "id": 0,
+      "description": "testando 5",
+      "status": "ToDo",
+      "createdAt": "2026-01-28",
+      "updatedAt": null,
+      "deletedAt": "2026-01-28 17:43:20.078603"
+    },
+    {
+      "id": 1,
+      "description": "teste 1 updated",
+      "status": "Done",
+      "createdAt": "2026-01-28",
+      "updatedAt": "2026-01-28",
+      "deletedAt": "2026-01-28 21:33:40.666595"
+    },
+    {
+      "id": 2,
+      "description": "teste 1 update",
+      "status": "In Progress",
+      "createdAt": "2026-01-28",
+      "updatedAt": "2026-01-28",
+      "deletedAt": null
+    },
+    {
+      "id": 3,
+      "description": "teste 2",
+      "status": "ToDo",
+      "createdAt": "2026-01-28",
+      "updatedAt": null,
+      "deletedAt": null
+    },
+    {
+      "id": 4,
+      "description": "teste 3",
+      "status": "ToDo",
+      "createdAt": "2026-01-28",
+      "updatedAt": null,
+      "deletedAt": null
+    },
+    {
+      "id": 5,
+      "description": "teste 4",
+      "status": "Done",
+      "createdAt": "2026-01-28",
+      "updatedAt": "2026-01-28",
+      "deletedAt": null
+    }
+  ]
+}
